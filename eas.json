@@ -8,17 +8,17 @@
       "developmentClient": true,
       "distribution": "internal"
     },
-    "preview": {
+    "Preview": {
       "distribution": "internal",
       "android": {
         "buildType": "apk"
       }
     },
-    "production": {
+    "Production": {
       "distribution": "store"
     }
   },
   "submit": {
-    "production": {}
+    "Production": {}
   }
 }
